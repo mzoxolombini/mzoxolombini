@@ -16,7 +16,6 @@ I lead data and AI teams in banking. In my research I build algorithms that desi
 
 ## Currently
 
-- Heading up data and analytics at Standard Bank South Africa
 - Finalising my PhD thesis, *Automated Design of Hyperspectral Image Segmentation*
 - Testing how well large language models can write and improve segmentation code
 
