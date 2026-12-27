@@ -32,7 +32,7 @@ I lead data and AI teams in banking. In my research I build algorithms that desi
 
 ## About Me
 
-I'm based in Johannesburg, South Africa. I started out as a software developer in 2007, moved into business analysis, and have worked in analytics since 2012, mostly in banking.
+I'm based in Pretoria, South Africa. I started out as a software developer in 2007, moved into business analysis, and have worked in analytics since 2012, mostly in banking.
 
 My research sits between computational intelligence and computer vision. Most segmentation methods depend on settings somebody has to choose by hand. I look at how to hand that job to a search algorithm, and whether the result really beats careful manual design.
 
