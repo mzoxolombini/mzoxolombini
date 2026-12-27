@@ -27,7 +27,10 @@ I lead data and AI teams in banking. In my research I build algorithms that desi
 - [hsi-dependency-aware](https://github.com/mzoxolombini/hsi-dependency-aware) - a genetic algorithm with dependency-aware encoding for watershed segmentation of hyperspectral images.
 - [auto-design-multi-level-threshold](https://github.com/mzoxolombini/auto-design-multi-level-threshold) - ten bio-inspired and hybrid algorithms for multilevel thresholding, comparing single-point and multipoint search.
 - [hy-pso-mri](https://github.com/mzoxolombini/hy-pso-mri) - HyPSO, a particle swarm optimiser with a hyper-heuristic controller, for brain MRI segmentation. Needs no training data.
+- [hsi-hyper-pso](https://github.com/mzoxolombini/hsi-hyper-pso) - memetic particle swarm optimisation for hyperspectral images. A hyper-heuristic sits above the swarm and chooses which hill-climbing search to use while it sets the thresholds.
 - [hsi-pso](https://github.com/mzoxolombini/hsi-pso) - particle swarm variants for hyperspectral classification, including one that uses reinforcement learning to choose its local search.
+- LLM and genetic algorithm transfer learning (no public repo yet) - an LLM passes on what a genetic algorithm learned from one image to give it a head start on the next. The job is multilevel thresholding.
+- Neural network tuning for credit card default (no public repo yet) - my master's dissertation. Particle swarm optimisation, grammatical evolution and differential evolution tune a network that predicts default.
 
 ## About Me
 
