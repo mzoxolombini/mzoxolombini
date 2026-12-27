@@ -86,6 +86,7 @@ My research sits between computational intelligence and computer vision. Most se
 
 ## Reviews And Coursework
 
+- [Non-neural CI for hyperspectral segmentation](https://doi.org/10.5281/zenodo.23606237) - data and PRISMA audit trail for a systematic literature review of non-neural computational intelligence methods, covering 90 studies
 - [optimisation-hed-slr](https://github.com/mzoxolombini/optimisation-hed-slr) - data and analysis scripts for a systematic literature review of HED, covering 48 studies
 - [MIT805-Part2](https://github.com/mzoxolombini/MIT805-Part2) - MapReduce algorithms in Java for an eCommerce dataset
 
