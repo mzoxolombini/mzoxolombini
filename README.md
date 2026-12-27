@@ -2,7 +2,7 @@
 
 # Mzoxolo Mbini
 
-Head of Data & Analytics at Standard Bank South Africa, and PhD researcher in computer science at the University of Pretoria.
+PhD researcher in computer science at the University of Pretoria.
 
 I lead data and AI teams in banking. In my research I build algorithms that design other algorithms, mostly for image segmentation.
 
