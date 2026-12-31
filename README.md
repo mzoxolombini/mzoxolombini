@@ -6,7 +6,7 @@ PhD researcher in computer science at the University of Pretoria.
 
 I lead data and AI teams in banking. In my research I build algorithms that design other algorithms, mostly for image segmentation.
 
-[LinkedIn](https://www.linkedin.com/in/mzoxolo-mbini-98427121) · [ORCID](https://orcid.org/0009-0009-2181-5296) · [Thesis code](https://github.com/mzoxolombini/hsi-automated-design)
+[Website](https://mzoxolombini.github.io) · [LinkedIn](https://www.linkedin.com/in/mzoxolo-mbini-98427121) · [ORCID](https://orcid.org/0009-0009-2181-5296) · [Thesis code](https://github.com/mzoxolombini/hsi-automated-design)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--2181--5296-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-2181-5296)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -30,7 +30,7 @@ I lead data and AI teams in banking. In my research I build algorithms that desi
 - [hsi-hyper-pso](https://github.com/mzoxolombini/hsi-hyper-pso) - memetic particle swarm optimisation for hyperspectral images. A hyper-heuristic sits above the swarm and chooses which hill-climbing search to use while it sets the thresholds.
 - [hsi-pso](https://github.com/mzoxolombini/hsi-pso) - particle swarm variants for hyperspectral classification, including one that uses reinforcement learning to choose its local search.
 - LLM and genetic algorithm transfer learning (no public repo yet) - an LLM passes on what a genetic algorithm learned from one image to give it a head start on the next. The job is multilevel thresholding.
-- Neural network tuning for credit card default (no public repo yet) - my master's dissertation. Particle swarm optimisation, grammatical evolution and differential evolution tune a network that predicts default.
+- [ann-optimisation](https://github.com/mzoxolombini/ann-optimisation) - my master's dissertation. Particle swarm optimisation, grammatical evolution and differential evolution tune a network that predicts default.
 
 ## About Me
 
