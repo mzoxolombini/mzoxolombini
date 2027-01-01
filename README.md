@@ -29,6 +29,7 @@ I lead data and AI teams in banking. In my research I build algorithms that desi
 - [hy-pso-mri](https://github.com/mzoxolombini/hy-pso-mri) - HyPSO, a particle swarm optimiser with a hyper-heuristic controller, for brain MRI segmentation. Needs no training data.
 - [hsi-hyper-pso](https://github.com/mzoxolombini/hsi-hyper-pso) - memetic particle swarm optimisation for hyperspectral images. A hyper-heuristic sits above the swarm and chooses which hill-climbing search to use while it sets the thresholds.
 - [hsi-pso](https://github.com/mzoxolombini/hsi-pso) - particle swarm variants for hyperspectral classification, including one that uses reinforcement learning to choose its local search.
+- [mode-seeking](https://github.com/mzoxolombini/mode-seeking) - k-nearest neighbour mode seeking in R. Every point climbs towards the densest spot nearby, and points that reach the same peak form a cluster.
 - [ann-optimisation](https://github.com/mzoxolombini/ann-optimisation) - my master's dissertation. Particle swarm optimisation, grammatical evolution and differential evolution tune a network that predicts default.
 
 ## About Me
